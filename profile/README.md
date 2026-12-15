@@ -11,8 +11,8 @@
 <!-- STATS:START -->
 <table>
   <tr>
-    <td align="center" width="25%"><h3>30</h3><sub>PUBLIC REPOS</sub></td>
-    <td align="center" width="25%"><h3>34</h3><sub>STARS</sub></td>
+    <td align="center" width="25%"><h3>39</h3><sub>PUBLIC REPOS</sub></td>
+    <td align="center" width="25%"><h3>39</h3><sub>STARS</sub></td>
     <td align="center" width="25%"><h3>13</h3><sub>FORKS</sub></td>
     <td align="center" width="25%"><h3>5</h3><sub>LANGUAGES</sub></td>
   </tr>
